@@ -1,0 +1,18 @@
+[
+  {
+    "email": "recruiter@asirobots.com",
+    "role": "hr",
+    "name": "Recruiter Name"
+  },
+  {
+    "email": "manager@asirobots.com",
+    "role": "manager",
+    "name": "Manager Name",
+    "org_unit_id": 123
+  },
+  {
+    "email": "employee@asirobots.com",
+    "role": "employee",
+    "name": "Employee Name"
+  }
+]

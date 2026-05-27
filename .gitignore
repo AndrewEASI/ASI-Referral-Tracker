@@ -1,0 +1,29 @@
+# ── Secrets ───────────────────────────────────────────────────────────────────
+.env
+
+# ── User registry (contains employee emails — never commit) ───────────────────
+ats-mcp-server/users.json
+
+# ── Generated data (contains candidate PII) ───────────────────────────────────
+referral_data.json
+referral_data.xlsx
+
+# ── Node ──────────────────────────────────────────────────────────────────────
+ats-mcp-server/node_modules/
+ats-mcp-server/dist/
+
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# ── OS ────────────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ── Editors ───────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
